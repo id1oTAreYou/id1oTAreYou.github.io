@@ -3,7 +3,17 @@
   <g transform="rotate(-17 80 42)" fill="none">
     <ellipse cx="80" cy="42" rx="76" ry="24" stroke="#4679ab" stroke-width="2.6"/>
     <ellipse cx="80" cy="42" rx="71" ry="20" stroke="#8ba8c8"/>
-    <circle cx="132" cy="24.5" r="5" fill="#da8515" stroke="#fff"/>
   </g>
-  <text x="79" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="37" font-weight="bold" font-style="italic" letter-spacing="-1.5" fill="#162970" stroke="#fff" stroke-width="5" paint-order="stroke">SIGACT</text>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="37" font-weight="bold" font-style="italic" letter-spacing="-1.5" fill="#162970" stroke="#fff" stroke-width="5" paint-order="stroke">
+    <text x="5" y="54" textLength="20" lengthAdjust="spacingAndGlyphs">S</text>
+    <text x="48" y="54" textLength="100" lengthAdjust="spacingAndGlyphs">GACT</text>
+  </g>
+  <g transform="translate(37 50) rotate(-82) scale(.6 .56)" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <path id="doodle" d="M-2 0C-10-4-5-15 3-11Q7-10 7-6L29-6Q37-6 37 0Q37 7 29 6L7 5Q6 12 0 11C-7 11-9 3-2 0Z"/>
+    </defs>
+    <use href="#doodle" fill="white" stroke="white" stroke-width="9"/>
+    <use href="#doodle" fill="#fff1cd" stroke="#c66805" stroke-width="3.2"/>
+    <path d="M-2 0l3 .3M27-5q-4 5 0 10M37 0l-3 .2" stroke="#c66805" stroke-width="2.2" fill="none"/>
+  </g>
 </svg>

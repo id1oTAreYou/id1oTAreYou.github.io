@@ -7,5 +7,32 @@
     <path d="M42 6v72M13 20q29 12 58 0M13 64q29-12 58 0"/>
   </g>
   <path fill="#006899" d="M4 29h76v26H4z"/>
-  <text x="42" y="51" fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="26" text-anchor="middle">ACM</text>
+  <text x="9" y="51.5" fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="26" textLength="36" lengthAdjust="spacingAndGlyphs">AC</text>
+  <!-- The knees share the cap line and both feet sit on the baseline. -->
+  <g transform="translate(45.4 32) scale(.302 .318)" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#ffbd86" stroke="#fff" stroke-width="3.4"
+          d="M50 31
+             C40 27 32 11 23 6
+             C18 3 13 5 12 11
+             L7 28C5 36 10 43 11 50
+             Q9 53 4 55C0 57 1 61 6 61
+             L16 60Q20 59 18 54C15 46 21 35 19 25L19 18
+             C23 25 23 31 25 36
+             C26 50 30 60 41 60Q47 60 50 57
+             Q56 61 62 60C73 58 76 47 76 35
+             Q77 28 81 18L82 24
+             C80 34 88 44 86 52
+             Q84 59 89 60L97 61Q102 59 97 55
+             Q93 52 93 48C93 41 97 34 94 25
+             L87 8C85 1 79 0 74 5
+             C65 14 60 27 50 31Z"/>
+    <!-- The inner contours separate each thigh from the nearer calf. -->
+    <path fill="#e98a55"
+          d="M17 16C22 13 26 22 29 29Q36 46 42 48Q46 50 50 49
+             Q57 53 68 35C74 23 77 12 83 15
+             Q75 32 74 42Q72 61 50 55Q29 61 27 42Q25 26 17 16Z"/>
+    <path fill="#bd5640" d="M50 34C44 37 46 44 50 48C54 44 56 37 50 34Z"/>
+    <path fill="none" stroke="#ad592f" stroke-width="2.5"
+          d="M14 17Q18 13 20 20M80 20Q82 13 86 16M50 50V57"/>
+  </g>
 </svg>
