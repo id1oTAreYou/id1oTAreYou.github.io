@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 84" width="160" height="84" role="img" aria-labelledby="title">
+  <title id="title">Special Interest Group on Average-Case Tharak</title>
+  <g transform="rotate(-17 80 42)" fill="none">
+    <ellipse cx="80" cy="42" rx="76" ry="24" stroke="#4679ab" stroke-width="2.6"/>
+    <ellipse cx="80" cy="42" rx="71" ry="20" stroke="#8ba8c8"/>
+    <circle cx="132" cy="24.5" r="5" fill="#da8515" stroke="#fff"/>
+  </g>
+  <text x="79" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="37" font-weight="bold" font-style="italic" letter-spacing="-1.5" fill="#162970" stroke="#fff" stroke-width="5" paint-order="stroke">SIGACT</text>
+</svg>
